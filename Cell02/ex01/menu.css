@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    padding-top: 60px;
+    background-color: #fff8e7;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.menu {
+    display: inline-block;
+    width: 240px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background-color: #8b4513;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+ul {
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: all 0.3s ease;
+    margin: 0;
+    padding: 5px 0 0;
+    list-style: none;
+}
+
+.menu:hover ul,
+.menu:focus-within ul {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+li {
+    padding: 12px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+li:hover {
+    filter: brightness(1.15);
+}
+
+.bread {
+    background-color: #e3a857;
+}
+
+.bread:first-child {
+    border-radius: 40px 40px 8px 8px;
+}
+
+.bread:last-child {
+    border-radius: 8px 8px 20px 20px;
+}
+
+.lettuce {
+    background-color: #9ccc65;
+}
+
+.ham {
+    background-color: #f4a6a6;
+}
+
+.cheese {
+    background-color: #ffd54f;
+}
