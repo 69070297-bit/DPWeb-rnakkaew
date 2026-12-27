@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+}
+
+section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 24px;
+    text-shadow: 0 0 5px black;
+}
+
+.image {
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+.first {
+    background-image: url("https://i.imgflip.com/qkbjv.jpg?a499392");
+}
+
+.second {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd1fs5uRGABP2VRIRowqknQnk6jcbFhLC6Qwh2ZNWKB-HkAugy-xgm7hL7&s=10");
+}
+
+.black {
+    background-color: black;
+}
