@@ -1,0 +1,12 @@
+body {
+    text-align: center;
+}
+
+#ft_list div {
+    width: 300px;
+    margin: 10px auto;
+    padding: 10px;
+    border: 1px solid black;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
