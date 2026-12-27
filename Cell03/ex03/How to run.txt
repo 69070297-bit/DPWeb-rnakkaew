@@ -1,0 +1,8 @@
+Type this in terminal:
+cd ~/discovery_piscine/cell03/ex03
+python -m http.server 8000
+
+After that type this in Google/whatever you use:
+http://localhost:8000
+
+To close press Ctrl + C in VSCode
