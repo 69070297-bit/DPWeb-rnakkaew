@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defend Your House from Roblox Evil Moon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="#howto">How to Play</a>
+        <a href="#play">Play</a>
+        <a href="#about">About</a>
+        <button type="button" id="more-menu-btn" aria-label="More options" aria-expanded="false" aria-controls="more-menu">⋯</button>
+        <div id="more-menu" hidden></div>
+    </nav>
+    <header>
+        <h1>Defend Your House from Roblox Evil Moon</h1>
+        <img src="MM3D_Moon.webp" alt="An evil moon" width="120">
+    </header>
+    <main>
+        <section id="howto">
+            <h2>How to Play</h2>
+            <p>Press Start, then click or tap the evil moons to destroy them.</p>
+            <p>You lose a life when an evil moon reaches the ground. You have 3 lives.</p>
+        </section>
+        <section id="play">
+            <h2>Play</h2>
+            <p>Score: <span id="score">0</span> | Lives: <span id="lives">3</span></p>
+            <button type="button" id="start">Start</button>
+            <p id="message"></p>
+            <div id="game"></div>
+        </section>
+        <section id="about">
+            <h2>About</h2>
+            <p>A small space game made with HTML, CSS and JavaScript for the 42 Bangkok Rush.</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
