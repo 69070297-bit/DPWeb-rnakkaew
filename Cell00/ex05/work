@@ -1,0 +1,34 @@
+Terminal:
+cd ~/discovery_piscine
+mkdir -p cell00/ex05
+cd cell00/ex05
+cat > build.sh << 'EOF'
+#!/bin/bash
+if [ $# -eq 0 ]; then
+    echo "No arguments supplied"
+else
+    for arg in "$@"; do
+        mkdir "ex$arg"
+    done
+fi
+EOF
+chmod +x build.sh
+
+
+Something:
+script="$PWD/build.sh"
+test_dir=$(mktemp -d)
+(cd "$test_dir" && "$script" && "$script" 00 01 02 && ls -l)
+
+
+Github:
+cd ~
+[ -d DPWeb-rnakkaew ] || git clone https://github.com/69070297-bit/DPWeb-rnakkaew.git
+cd DPWeb-rnakkaew
+git pull
+mkdir -p Cell00/ex05
+cp ~/discovery_piscine/cell00/ex05/build.sh Cell00/ex05/
+git add Cell00/ex05/build.sh
+git update-index --chmod=+x Cell00/ex05/build.sh
+git commit -m "add build.sh"
+git push
